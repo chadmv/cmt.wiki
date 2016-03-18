@@ -1,0 +1,1 @@
+The file component is used to import or reference a Maya file.
